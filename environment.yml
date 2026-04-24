@@ -1,0 +1,26 @@
+name: genai_final
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  # Core Data Science & ML Libraries (Best installed via Conda)
+  - scikit-learn
+  - pandas
+  - matplotlib
+  - pytorch
+  - pytorch-cuda=11.8  # standard for RTX 3050, ensures GPU acceleration
+  # Deep Learning & Application Libraries (Installed via Pip)
+  - pip:
+    - transformers
+    - peft
+    - accelerate
+    - bitsandbytes
+    - gradio
+    - nltk
+    - rouge-score
+    - bert-score
+    - requests

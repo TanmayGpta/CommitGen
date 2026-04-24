@@ -1,0 +1,18 @@
+# Python Virtual Environments
+venv/
+env/
+genai_final/
+__pycache__/
+*.pyc
+
+# Massive Model Weights & Checkpoints (DO NOT UPLOAD THESE)
+cmg-qlora-output/
+cmg-qlora-final/
+
+# Local Databases & Generated Outputs
+commits_audit.db
+predictions.jsonl
+
+# System Files
+.DS_Store
+Thumbs.db
